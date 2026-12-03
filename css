@@ -1,0 +1,193 @@
+
+/* ORTHODOX SUNDAY SCHOOL WEBSITE */
+
+:root {
+  --green: #183c35;
+  --gold: #d6a443;
+  --cream: #f7f4eb;
+  --dark: #202b27;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+  background: var(--green);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+#menuBtn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 0;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #183c35,
+    #315d4e
+  );
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 18px 0;
+}
+
+.hero h2 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #18251f;
+  padding: 12px 24px;
+  margin: 12px 5px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: white;
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.section h2 {
+  color: var(--green);
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+/* SERVICE CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.card h3 {
+  color: var(--green);
+  margin-bottom: 12px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  transition: 0.3s;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+  .header {
+    padding: 15px 5%;
+  }
+
+  #menuBtn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 20px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 75px 15px;
+  }
+
+  .section {
+    padding: 45px 5%;
+  }
+}
